@@ -1,14 +1,11 @@
 import React from 'react';
-import { Clapperboard, Star } from 'lucide-react';
 
 const Header: React.FC = () => {
   return (
     <header className="w-full py-8 px-4 flex flex-col items-center justify-center text-center relative z-10">
-      <div className="flex items-center space-x-3 mb-3 animate-bounce">
-        <Clapperboard className="text-purple-500 w-8 h-8" />
-        <Star className="text-yellow-400 w-10 h-10 fill-current" />
-        <Clapperboard className="text-purple-500 w-8 h-8" />
-      </div>
+      <h2 className="text-lg md:text-2xl font-black tracking-[0.2em] text-transparent bg-clip-text bg-gradient-to-r from-gray-200 via-white to-gray-200 mb-2 drop-shadow-lg uppercase">
+        DİJİTAL DÖNÜŞÜM TOPLULUĞU
+      </h2>
       
       <div className="flex flex-col items-center justify-center">
         <h1 className="text-4xl md:text-6xl font-comic tracking-wider text-white drop-shadow-[0_0_15px_rgba(168,85,247,0.8)]">
